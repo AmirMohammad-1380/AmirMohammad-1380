@@ -4,7 +4,7 @@
 - 💞️ I want to collaborate on Data Analysis and visualization with Python and SQL. 
 - 📫 How to reach me 
 - 😄 Pronouns: ...
-- ⚡ Fun fact: Studied Industrial Engineering! Interested in Computer Science, Physics, and beloved Mathematics!
+- ⚡ Fun fact: Studied Industrial Engineering! Interested in aircrafts, Physics, and beloved Mathematics!
 
 <!---
 AmirMohammad-1380/AmirMohammad-1380 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
